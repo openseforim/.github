@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Suggest a book
+    url: https://github.com/openseforim/candidates/issues/new?template=suggest-a-work.yml
+    about: Propose a Hebrew or Judaica work for a new reader.
+  - name: Help
+    url: https://openseforim.org/help/
+    about: How to use a reader, and how corrections work.

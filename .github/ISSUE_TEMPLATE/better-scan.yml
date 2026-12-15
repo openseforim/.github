@@ -1,0 +1,25 @@
+name: Point to a better scan
+description: A clearer or more complete scan of the printed edition, or of a better edition, for a reader.
+title: "Scan: "
+labels: ["scan"]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Work
+      description: The reader, and the part or the pages, if it is only some pages.
+      placeholder: "Ma'agal Tov, pages 40–48"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the scan
+      description: archive.org, HathiTrust, HebrewBooks, Google Books, or a library's digital collection.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is better
+      description: For example, clearer pages, no missing pages, a better or earlier edition, the editor's own copy.

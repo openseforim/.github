@@ -1,0 +1,51 @@
+name: Report a mistake
+description: A misread word in the original, a wrong translation, a wrong reference, or another error in a reader.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A short report is enough: the passage, and what it should be.
+        Tip: the "Report a mistake" link on a reader page fills in the passage for you.
+  - type: input
+    id: passage
+    attributes:
+      label: Passage
+      description: The link to the passage (click its paragraph or line number on the page and copy the address), or the part and paragraph.
+      placeholder: "https://openseforim.org/weiss/part-12.html"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of mistake?
+      options:
+        - The original text (a misread word or letter)
+        - The English translation
+        - A reference (a verse, a Talmud passage, another source)
+        - A note, a heading or an index
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now
+      description: Copy the words that are wrong.
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you know (optional)
+      description: The scan, another edition, a dictionary, a source. A page number or a link helps.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit (optional)
+      description: If we use your correction, the name we may thank you by. Leave empty to stay anonymous.
