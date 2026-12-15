@@ -65,6 +65,7 @@ To help: found a mistake? Open an issue on the work's repository. To suggest a b
 
 | Work | Reader | Repository | Status |
 |---|---|---|---|
+| Nathan ben Jehiel of Rome, *Sefer he-Arukh* | [openseforim.org/arukh](https://openseforim.org/arukh/) | [arukh](https://github.com/openseforim/arukh) | Pilot · the letter Vav (Kohut, vol. 3) |
 | Barhebraeus, *Chronography* | [openseforim.org/barhebraeus](https://openseforim.org/barhebraeus/) | [barhebraeus](https://github.com/openseforim/barhebraeus) | Complete · 599 pages |
 | Defus: open scans of printed Hebrew books | [openseforim.org/defus](https://openseforim.org/defus/) | [defus](https://github.com/openseforim/defus) | Prototype |
 
