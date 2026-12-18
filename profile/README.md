@@ -30,6 +30,8 @@ To help: found a mistake? Open an issue on the work's repository. To suggest a b
 | Joseph Karo, *Maggid Meisharim* | [openseforim.org/maggid-meisharim](https://openseforim.org/maggid-meisharim/) | [maggid-meisharim](https://github.com/openseforim/maggid-meisharim) | Complete · the whole Vilna 1875 print (pp. 3–104): the preface, the Admonitions, the Torah portions, the Prophets and the Writings |
 | Azariah de' Rossi, *Me'or Einayim* | [openseforim.org/meor-einayim](https://openseforim.org/meor-einayim/) | [meor-einayim](https://github.com/openseforim/meor-einayim) | Imrei Binah complete |
 | Leone Modena, *Ari Nohem* | [openseforim.org/ari-nohem](https://openseforim.org/ari-nohem/) | [ari-nohem](https://github.com/openseforim/ari-nohem) | Complete · the whole edition of 1840: the text, the introductions, the key and the notes |
+| Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi* | [openseforim.org/tzitzat-novel-tzvi](https://openseforim.org/tzitzat-novel-tzvi/) | [tzitzat-novel-tzvi](https://github.com/openseforim/tzitzat-novel-tzvi) | In progress · Parts 1–13 (prefaces, outbreak of 1665–66, Venice/Prague/Smyrna/Livorno correspondence, Gallipoli reports, and the opening of the reply to Supino) |
+| Naḥman Krochmal, *Moreh Nevukhei ha-Zeman* | [openseforim.org/krochmal-moreh](https://openseforim.org/krochmal-moreh/) | [krochmal-moreh](https://github.com/openseforim/krochmal-moreh) | In progress · the author's preface and Gates 1–14 of 17 |
 
 ## Memoirs and travel
 
@@ -60,7 +62,7 @@ To help: found a mistake? Open an issue on the work's repository. To suggest a b
 
 | Work | Reader | Repository | Status |
 |---|---|---|---|
-| Estori ha-Parḥi, *Kaftor va-Feraḥ* | [openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/) | [kaftor-va-ferah](https://github.com/openseforim/kaftor-va-ferah) | In progress · Chapters 6–9 and 11 complete |
+| Estori ha-Parḥi, *Kaftor va-Feraḥ* | [openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/) | [kaftor-va-ferah](https://github.com/openseforim/kaftor-va-ferah) | Complete · Chapters 6–9, 11, 16, and 47 (Transjordan) complete |
 | Samuel Bochart, *Hierozoicon* | [openseforim.org/bochart](https://openseforim.org/bochart/) | [bochart](https://github.com/openseforim/bochart) | In progress · 94 chapters |
 | Ludwig Lewysohn, *Die Zoologie des Talmuds* | [openseforim.org/lewysohn](https://openseforim.org/lewysohn/) | [lewysohn](https://github.com/openseforim/lewysohn) | Complete |
 | Immanuel Löw, *Die Flora der Juden* | [openseforim.org/loew](https://openseforim.org/loew/) | [loew](https://github.com/openseforim/loew) | Sample · selected pages |
@@ -69,7 +71,7 @@ To help: found a mistake? Open an issue on the work's repository. To suggest a b
 
 | Work | Reader | Repository | Status |
 |---|---|---|---|
-| Nathan ben Jehiel of Rome, *Sefer he-Arukh* | [openseforim.org/arukh](https://openseforim.org/arukh/) | [arukh](https://github.com/openseforim/arukh) | Pilot · the letter Vav (Kohut, vol. 3) |
+| Nathan ben Jehiel of Rome, *Sefer he-Arukh* | [openseforim.org/arukh](https://openseforim.org/arukh/) | [arukh](https://github.com/openseforim/arukh) | In progress · 3 of 22 letters (ו–ח), part of ד |
 | Barhebraeus, *Chronography* | [openseforim.org/barhebraeus](https://openseforim.org/barhebraeus/) | [barhebraeus](https://github.com/openseforim/barhebraeus) | Complete · 599 pages |
 | Defus: open scans of printed Hebrew books | [openseforim.org/defus](https://openseforim.org/defus/) | [defus](https://github.com/openseforim/defus) | Prototype |
 
